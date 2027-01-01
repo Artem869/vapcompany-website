@@ -54,7 +54,7 @@ const services = [
 
 const stats = [
   { value: '500+', label: 'Выполненных проектов' },
-  { value: '2+', label: 'Лет на рынке' },
+  { value: '4+', label: 'Лет на рынке' },
   { value: '95%', label: 'Процент побед в тендерах' },
   { value: '24/7', label: 'Поддержка клиентов' },
 ];
